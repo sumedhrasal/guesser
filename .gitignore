@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+.build-llamacpp/
+.build-llamacpp.*.log
+third_party/

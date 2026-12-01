@@ -1,0 +1,142 @@
+[
+ {
+  "engine": "llama.cpp GPU",
+  "guesser": "DSpark (DeepSeek)",
+  "file": "runs/block4b/pbar/dspark_p0.json",
+  "speedup": {
+   "chat": 2.277,
+   "code": 3.511
+  },
+  "tokens_per_round": {
+   "chat": null,
+   "code": null
+  },
+  "found": true
+ },
+ {
+  "engine": "llama.cpp GPU",
+  "guesser": "ours block 7",
+  "file": "runs/block4b/pbar/ours7_p0.json",
+  "speedup": {
+   "chat": 1.559,
+   "code": 2.7
+  },
+  "tokens_per_round": {
+   "chat": null,
+   "code": null
+  },
+  "found": true
+ },
+ {
+  "engine": "llama.cpp CPU",
+  "guesser": "DSpark (DeepSeek)",
+  "file": "runs/paper/paper_cpu_dspark.json",
+  "speedup": {
+   "chat": 2.12,
+   "code": 3.31
+  },
+  "tokens_per_round": {
+   "chat": null,
+   "code": null
+  },
+  "found": true
+ },
+ {
+  "engine": "llama.cpp CPU",
+  "guesser": "ours block 7",
+  "file": "runs/paper/paper_cpu_ours7.json",
+  "speedup": {
+   "chat": 1.441,
+   "code": 2.546
+  },
+  "tokens_per_round": {
+   "chat": null,
+   "code": null
+  },
+  "found": true
+ },
+ {
+  "engine": "vLLM GPU",
+  "guesser": "DSpark (DeepSeek)",
+  "file": "runs/vllm/vllm_ds7.json",
+  "speedup": {
+   "chat": 2.875,
+   "code": 4.403
+  },
+  "tokens_per_round": {
+   "chat": 3.77,
+   "code": 5.779
+  },
+  "found": true
+ },
+ {
+  "engine": "vLLM GPU",
+  "guesser": "ours block 7",
+  "file": "runs/vllm/vllm_ours7.json",
+  "speedup": {
+   "chat": 1.936,
+   "code": 3.392
+  },
+  "tokens_per_round": {
+   "chat": 2.512,
+   "code": 4.422
+  },
+  "found": true
+ },
+ {
+  "engine": "vLLM GPU Triton",
+  "guesser": "DSpark (DeepSeek)",
+  "file": "runs/vllm/vllm_tr_ds7.json",
+  "speedup": {
+   "chat": 2.83,
+   "code": 4.385
+  },
+  "tokens_per_round": {
+   "chat": 3.773,
+   "code": 5.863
+  },
+  "found": true
+ },
+ {
+  "engine": "vLLM GPU Triton",
+  "guesser": "ours block 7",
+  "file": "runs/vllm/vllm_tr_ours7.json",
+  "speedup": {
+   "chat": 1.878,
+   "code": 3.259
+  },
+  "tokens_per_round": {
+   "chat": 2.502,
+   "code": 4.368
+  },
+  "found": true
+ },
+ {
+  "engine": "vLLM Triton adaptive",
+  "guesser": "DSpark (DeepSeek)",
+  "file": "runs/vllm/vllm_tr_ds7_adapt.json",
+  "speedup": {
+   "chat": 2.762,
+   "code": 4.304
+  },
+  "tokens_per_round": {
+   "chat": 3.695,
+   "code": 5.774
+  },
+  "found": true
+ },
+ {
+  "engine": "vLLM Triton adaptive",
+  "guesser": "ours block 7",
+  "file": "runs/vllm/vllm_tr_ours7_adapt.json",
+  "speedup": {
+   "chat": 1.87,
+   "code": 3.252
+  },
+  "tokens_per_round": {
+   "chat": 2.499,
+   "code": 4.368
+  },
+  "found": true
+ }
+]

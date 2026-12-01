@@ -1,0 +1,50 @@
+[
+ {
+  "frac": 25,
+  "train_answer_tokens": 2002729,
+  "val_eal": 2.636,
+  "val_eal_per_pass": [
+   2.187,
+   2.51,
+   2.636
+  ],
+  "timed_ckpt": "1",
+  "timed_ckpt_val_eal": 2.509737150674223,
+  "speedup": {
+   "chat": 1.255,
+   "code": 1.896
+  }
+ },
+ {
+  "frac": 50,
+  "train_answer_tokens": 4021056,
+  "val_eal": 3.034,
+  "val_eal_per_pass": [
+   2.499,
+   2.88,
+   3.034
+  ],
+  "timed_ckpt": "1",
+  "timed_ckpt_val_eal": 2.8804023353527457,
+  "speedup": {
+   "chat": 1.38,
+   "code": 2.173
+  }
+ },
+ {
+  "frac": 100,
+  "train_answer_tokens": null,
+  "val_eal": 3.431,
+  "val_eal_per_pass": [
+   2.858,
+   3.239,
+   3.431
+  ],
+  "timed_ckpt": "2",
+  "timed_ckpt_val_eal": 3.4305660054719564,
+  "speedup": {
+   "chat": 1.559,
+   "code": 2.7
+  }
+ }
+]
