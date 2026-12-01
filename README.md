@@ -1,7 +1,6 @@
-# Block Drafting on a Budget
+# Block Drafting on One Consumer GPU
 
-Code for the paper *Block Drafting on a Budget: A DSpark-Format Speculative Guesser for Qwen3-4B Trained on One
-Consumer GPU*.
+Code for the paper *Block Drafting on One Consumer GPU*.
 
 We train a DSpark-format block guesser (block 7, same architecture as DeepSeek's released `dspark_qwen3_4b_block7`)
 for Qwen3-4B on one RTX 3090 Ti: 20k prompts (10k UltraChat + 10k Magicoder), the model's own greedy answers
